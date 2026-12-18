@@ -1,5 +1,16 @@
 # Hangar 2600 FX
 
+**This edition has moved to [Hangar 2600](https://github.com/ImperishableNEET/hangar-2600).**
+
+[Play FX](https://imperishableneet.github.io/hangar-2600/?edition=fx) · [Latest release](https://github.com/ImperishableNEET/hangar-2600/releases/latest) · [Current source and instructions](https://github.com/ImperishableNEET/hangar-2600/tree/main/src/fx)
+
+This repository preserves earlier releases and development history. Please file issues in the [unified repository](https://github.com/ImperishableNEET/hangar-2600/issues).
+
+---
+
+## Archived documentation
+
+
 **Hangar editions**  [Stock](https://github.com/ImperishableNEET/hangar-2600) &middot; [DPC (1984 hardware)](https://github.com/ImperishableNEET/hangar-2600-dpc) &middot; **FX (ARM)**
 
 An experimental Doom E1M1 demake for an unmodified NTSC Atari 2600. This edition uses a 32 KiB CDFJ+ cartridge with an ARM coprocessor for real-time BSP rendering.
